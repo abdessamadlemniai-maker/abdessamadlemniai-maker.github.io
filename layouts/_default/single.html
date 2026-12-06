@@ -1,0 +1,36 @@
+{{ define "main" }}
+<article class="article"{{ if .Params.rtl }} dir="rtl" lang="ar"{{ end }}>
+  <header class="page-head">
+    {{ if eq .Section "blog" }}
+      <p class="meta">{{ .Date | time.Format ":date_long" }}{{ range .GetTerms "rubriques" }} · <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</p>
+    {{ end }}
+    <h1>{{ .Title }}</h1>
+  </header>
+
+  <div class="prose">
+    {{ .Content }}
+  </div>
+
+  {{ $imgs := .Resources.ByType "image" }}
+  {{ if $imgs }}
+  <div class="galerie">
+    {{ range $imgs }}<img src="{{ .RelPermalink }}" alt="Illustration de la publication" loading="lazy">{{ end }}
+  </div>
+  {{ end }}
+
+  {{ with .Params.source }}
+  <p class="source">Source citée : <a href="{{ .url }}">{{ .titre }}</a></p>
+  {{ end }}
+
+  {{ with .Params.linkedin }}
+  <p class="origine" dir="ltr">Publié initialement sur LinkedIn — <a href="{{ . }}">voir la publication et les commentaires</a>.</p>
+  {{ end }}
+
+  {{ if eq .Section "blog" }}
+  <nav class="voisins" dir="ltr">
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title | truncate 60 }}</a>{{ end }}
+    {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title | truncate 60 }} →</a>{{ end }}
+  </nav>
+  {{ end }}
+</article>
+{{ end }}

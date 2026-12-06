@@ -1,0 +1,51 @@
+baseURL = "https://abdessamadlemniai-maker.github.io/"
+languageCode = "fr-FR"
+defaultContentLanguage = "fr"
+title = "Abdessamad LEMNIAI"
+enableRobotsTXT = true
+summaryLength = 40
+removePathAccents = true
+titleCaseStyle = "none"
+
+[pagination]
+  pagerSize = 12
+
+[taxonomies]
+  rubrique = "rubriques"
+
+[params]
+  auteur = "Abdessamad LEMNIAI"
+  sousTitre = "Doctorant en droit privé · Université Sidi Mohamed Ben Abdellah, Fès"
+  description = "Responsabilité des entreprises à l'ère de la transition écologique : cas des sociétés au Maroc. RSE, ESG, droit et intelligence artificielle."
+  orcid = "https://orcid.org/0009-0007-9443-8925"
+  linkedin = "https://www.linkedin.com/in/abdessamad-lemniai-7973b518b"
+  email = ""
+
+[menus]
+  [[menus.main]]
+    name = "Accueil"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "Thèse"
+    pageRef = "/these"
+    weight = 2
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 3
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/blog"
+    weight = 4
+  [[menus.main]]
+    name = "Ressources Droit & IA"
+    pageRef = "/ressources"
+    weight = 5
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 6
+
+[markup.goldmark.renderer]
+  unsafe = true

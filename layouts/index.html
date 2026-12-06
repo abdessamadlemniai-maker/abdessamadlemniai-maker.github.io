@@ -1,0 +1,31 @@
+{{ define "main" }}
+<section class="hero">
+  <img class="portrait" src="{{ "img/photo.jpg" | relURL }}" alt="Portrait d'Abdessamad LEMNIAI" width="160" height="160">
+  <div>
+    <p class="eyebrow">Doctorant en droit privé</p>
+    <h1>{{ site.Params.auteur }}</h1>
+    <p class="lead">{{ site.Params.sousTitre }}</p>
+    <p class="hero-links">
+      <a class="btn" href="{{ "these/" | relURL }}">Ma thèse</a>
+      <a class="btn ghost" href="{{ site.Params.orcid }}">ORCID</a>
+      <a class="btn ghost" href="{{ site.Params.linkedin }}">LinkedIn</a>
+    </p>
+  </div>
+</section>
+
+<section class="prose intro">
+  {{ .Content }}
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>Derniers articles du blog</h2>
+    <a href="{{ "blog/" | relURL }}">Tous les articles →</a>
+  </div>
+  <div class="cards">
+    {{ range first 6 (where site.RegularPages "Section" "blog") }}
+      {{ partial "carte.html" . }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}

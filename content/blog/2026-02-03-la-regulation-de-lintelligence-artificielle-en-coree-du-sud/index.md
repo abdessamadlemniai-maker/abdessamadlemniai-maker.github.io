@@ -1,0 +1,17 @@
+---
+title: "La régulation de l’intelligence artificielle en Corée du Sud : portée et limites"
+date: 2026-02-03T12:58:09.780Z
+rubriques: ["Droit & intelligence artificielle"]
+summary: "La loi sud-coréenne sur l’intelligence artificielle structure le secteur, mais ses imprécisions et lacunes fragilisent la protection des droits et l’équité concurrentielle."
+linkedin: "https://www.linkedin.com/posts/abdessamad-lemniai-7973b518b_la-cor%C3%A9e-du-sud-a-adopt%C3%A9-une-l%C3%A9gislation-activity-7424436033678770176-tiX2"
+---
+
+La Corée du Sud a adopté une législation pionnière encadrant l’intelligence artificielle, entrée en vigueur en janvier 2026, faisant de ce secteur un axe stratégique de sa politique publique. Ce cadre normatif vise à répondre à la généralisation rapide des usages de l’IA dans les médias, la santé, l’administration et le monde du travail, tout en accompagnant le développement industriel et technologique du pays. Toutefois, cette régulation soulève de nombreuses interrogations quant à sa portée réelle, sa clarté normative et l’effectivité de la protection des droits fondamentaux.
+
+La loi impose notamment l’identification explicite des contenus générés par intelligence artificielle par l’apposition de filigranes, ainsi que des obligations renforcées pour les systèmes qualifiés d’« IA à fort impact », utilisés dans des domaines sensibles tels que le diagnostic médical ou le recrutement. Ces systèmes doivent faire l’objet d’évaluations préalables des risques, documenter leurs processus décisionnels et, pour les modèles les plus puissants, fournir des rapports de sécurité. Le non-respect de ces obligations expose les contrevenants à des sanctions financières pouvant atteindre 170 000 euros.
+
+Néanmoins, le texte est critiqué pour son manque de précision conceptuelle, en particulier quant à la définition des systèmes à fort impact, et pour l’absence de mécanismes effectifs de recours au profit des personnes affectées par des décisions automatisées. La loi demeure silencieuse sur les droits subjectifs des individus face à l’IA, notamment en matière de contestation, de réparation ou de transparence algorithmique, ce qui limite sa capacité à garantir une protection juridique substantielle.
+
+Par ailleurs, l’application de ces exigences réglementaires apparaît inégalitaire. Les entreprises nationales, en particulier les petites et moyennes structures, font état de difficultés concrètes liées au manque de temps, de moyens financiers et de ressources humaines pour se conformer aux nouvelles obligations. À l’inverse, les grandes entreprises technologiques étrangères opérant sur le marché sud-coréen, dès lors qu’elles dépassent certains seuils d’activité, sont également soumises à la loi, ce qui suscite un débat sur l’équité concurrentielle et le risque de désavantage pour l’écosystème local de l’innovation.
+
+Enfin, la loi n’apporte pas de réponse pleinement satisfaisante aux dérives déjà constatées en matière d’atteintes aux droits numériques, notamment la diffusion massive de contenus générés par IA à partir de données personnelles obtenues illicitement. L’absence d’un cadre clair de responsabilité et de protection des victimes fragilise la crédibilité du dispositif. Si cette initiative constitue une étape importante vers la structuration d’un écosystème national de l’intelligence artificielle, elle demeure imparfaite et révèle la tension persistante entre impératifs de régulation, protection des droits et volonté de compétitivité technologique.

@@ -1,0 +1,30 @@
+{{ define "main" }}
+<header class="page-head">
+  <h1>{{ .Title }}</h1>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+</header>
+
+{{ if or (eq .Section "blog") (eq .Kind "term") }}
+<nav class="filtres">
+  <a href="{{ "blog/" | relURL }}" {{ if eq .Kind "section" }}class="active"{{ end }}>Tout</a>
+  {{ range site.Taxonomies.rubriques.ByCount }}
+    <a href="{{ .Page.RelPermalink }}" {{ if eq $.RelPermalink .Page.RelPermalink }}class="active"{{ end }}>{{ .Page.Title }} <span>{{ .Count }}</span></a>
+  {{ end }}
+</nav>
+{{ end }}
+
+{{ $pages := .Pages }}
+{{ if eq .Kind "term" }}{{ $pages = .Pages }}{{ end }}
+{{ $pag := .Paginate $pages.ByDate.Reverse }}
+<div class="cards">
+  {{ range $pag.Pages }}{{ partial "carte.html" . }}{{ end }}
+</div>
+
+{{ if gt $pag.TotalPages 1 }}
+<nav class="pager">
+  {{ with $pag.Prev }}<a href="{{ .URL }}">← Plus récents</a>{{ end }}
+  <span>Page {{ $pag.PageNumber }} / {{ $pag.TotalPages }}</span>
+  {{ with $pag.Next }}<a href="{{ .URL }}">Plus anciens →</a>{{ end }}
+</nav>
+{{ end }}
+{{ end }}

@@ -1,0 +1,9 @@
+---
+title: "Gouvernance de la transition écologique : enjeux institutionnels en France et au Maroc"
+date: 2025-10-26T09:36:19.936Z
+rubriques: ["Transition écologique & RSE"]
+summary: "La comparaison souligne la nécessité de renforcer au Maroc le cadre institutionnel et juridique de la transition écologique, la responsabilité publique et la participation citoyenne."
+linkedin: "https://www.linkedin.com/posts/abdessamad-lemniai-7973b518b_la-transition-%C3%A9cologique-en-france-se-heurte-activity-7388146454751576064-o5bP"
+---
+
+La transition écologique en France se heurte à de multiples obstacles, comme le montre l’article du Monde du 25 octobre 2025. Monique Barbut, une femme de la société civile sur le terrain miné de la transition écologique. Dans un « terrain miné » marqué par les résistances politiques, les contraintes économiques, les inerties institutionnelles et la fragmentation des compétences entre les secteurs de l’énergie, de l’aménagement et de la biodiversité. Monique Barbut, issue de la société civile, tente d’introduire une gouvernance fondée sur la rationalité juridique, l’éthique et la participation citoyenne, malgré la prévalence des logiques de greenwashing et des intérêts privés. Transposée au contexte marocain, on révèle un retard structurel encore plus prononcé : bien que le Maroc dispose d’un ministère de l’Énergie, des Mines et du Développement durable, il n’existe pas de ministère spécifiquement dédié à la transition écologique, et les responsabilités environnementales restent dispersées entre plusieurs départements, limitant la cohérence et l’effectivité de la gouvernance. Cette comparaison souligne l’urgence pour le Maroc de renforcer son cadre institutionnel et juridique, de rendre la durabilité juridiquement opposable et de garantir la responsabilité publique et la participation citoyenne, conditions indispensables pour transformer la transition écologique en principe directeur de l’action publique.

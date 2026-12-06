@@ -1,0 +1,5 @@
+<article class="card"{{ if .Params.rtl }} dir="rtl"{{ end }}>
+  <p class="meta">{{ .Date | time.Format ":date_long" }}{{ with .Params.rubriques }} · {{ index . 0 }}{{ end }}</p>
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p>{{ with .Params.summary }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 180 }}{{ end }}</p>
+</article>
